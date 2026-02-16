@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Helper scripts (not part of submission)
+*.py
+!requirements.txt
+
+# Temp files
+*.joblib
+*.pkl
+*.txt
+*.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Visualisation PNGs saved separately
+*.png
+visualizations/
